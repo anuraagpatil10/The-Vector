@@ -1,18 +1,26 @@
-# Compiled binaries
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Compiled / legacy binaries
 *.exe
 *.o
 *.out
 a.out
+db
 
-# Build directories
+# Build
 build/
 bin/
+dist/
 
-# IDE files
+# IDE / OS
 .vscode/
 .idea/
 *.user
-
-# OS files
 .DS_Store
 Thumbs.db
